@@ -1,4 +1,5 @@
 .venv/
-_pycache_/
-*pyc
+__pycache__/
+*.pyc
 .env
+raspberry-pi/*.png
